@@ -73,3 +73,8 @@ Mobile architecture · networking and reliability · offline-first systems · re
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,100:6C63FF&height=120&section=footer&animation=fadeIn" width="100%" alt="" />
 </div>
+
+
+## 📊 GitHub activity
+
+![GitHub streak](https://streak-stats.demolab.com/?user=fares1908&theme=tokyonight&hide_border=false)
