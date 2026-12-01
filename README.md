@@ -59,7 +59,7 @@ Developed the Flutter digital business card application, including NFC, QR, wall
 
 ## 🌱 Personal & academic projects
 
-<table><tr><td width="50%"><h3>Raaihom (راعيهم)</h3><p>Personal product in development. Flutter application with Express and PostgreSQL; product work remains private.</p></td><td width="50%"><h3>Clinexa</h3><p>Personal healthcare project. Built patient and doctor Flutter applications using Clean Architecture, BLoC/Cubit, REST and secure session storage.</p></td></tr><tr><td width="50%"><h3>Dokkan POS</h3><p>Personal point-of-sale project. Flutter, Riverpod and Drift/SQLite with local checkout, queued API sync, barcode scanning and receipt printing.</p></td><td width="50%"><h3>Speaking Fingers</h3><p>Team graduation project for Arabic sign language recognition, graded Excellent. Academic work involved machine learning and mobile integration.</p></td></tr></table>
+<table><tr><td width="50%"><h3>Raaihom (راعيهم)</h3><p>Personal product in development; source code remains private.</p></td><td width="50%"><h3>Clinexa</h3><p>Personal healthcare project. Flutter applications for patients and doctors.</p></td></tr><tr><td width="50%"><h3>Dokkan POS</h3><p>Personal point-of-sale project. Flutter point-of-sale and inventory work, including barcode scanning and receipt printing.</p></td><td width="50%"><h3>Speaking Fingers</h3><p>Team graduation project for Arabic sign language recognition, graded Excellent. Academic work involved machine learning and mobile integration.</p></td></tr></table>
 
 ## 🔭 Engineering interests
 
